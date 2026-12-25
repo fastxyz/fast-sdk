@@ -8,6 +8,10 @@
     "test": {
       "dependsOn": ["^build"]
     },
+    "@fastxyz/cli#test": {
+      "dependsOn": ["^build"],
+      "inputs": ["$TURBO_DEFAULT$", "$TURBO_ROOT$/skills/fast/SKILL.md"]
+    },
     "dev": {
       "cache": false,
       "persistent": true
